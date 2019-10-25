@@ -28,6 +28,7 @@ In my example I exercised several .py files:
 
 **Command line face recognition:**
 -	To start form command line in my case run command:  _face_recognition knownFace unknownFace_
+
 The output:
 unknownFace/group04.jpeg,unknown_person
 unknownFace/group04.jpeg,DonaldTrump
@@ -48,6 +49,7 @@ unknownFace/un06.jpg,unknown_person
 unknownFace/un05.jpg,unknown_person
 
 -	Get a distance how actually images match has to input tag --show-distance true: _face_recognition --show-distance true knownFace unknownFace_
+
 The output:
 unknownFace/group04.jpeg,unknown_person,None
 unknownFace/group04.jpeg,DonaldTrump,0.5497696856591784
@@ -68,6 +70,7 @@ unknownFace/un06.jpg,unknown_person,None
 unknownFace/un05.jpg,unknown_person,None
 
 -	To make face recognition more precisely we can increase tolerance:  _face_recognition --tolerance 0.50 knownFace unknownFace _
+
 The output:
 unknownFace/group04.jpeg,unknown_person
 unknownFace/group04.jpeg,unknown_person
@@ -88,6 +91,7 @@ unknownFace/un06.jpg,unknown_person
 unknownFace/un05.jpg,unknown_person
 
 -	If we want just only names: _face_recognition knownFace unknownFace | cut -d ',' -f2 _
+
 The output:
 unknown_person
 DonaldTrump
