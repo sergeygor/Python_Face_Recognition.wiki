@@ -1,4 +1,6 @@
-Welcome to the Python_Face_Recognition wiki!
+                            **Welcome to the Python_Face_Recognition wiki!**
+***
+
 
 **Face Recognition**
 Recognize and manipulate faces from Python or from the command line with
