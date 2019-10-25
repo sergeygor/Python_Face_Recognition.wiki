@@ -23,13 +23,6 @@ In my example I exercised several .py files:
 -	matchFaces.py: Compare the images and find if the desired person on the image
 -	pullFaces.py: Pull faces from the image with group of faces on the image
 
-Preconditions:
-1.	Install CMake. This is an open-source, cross-platform family of tools designed to build, test and package software.
-< pip install cmake >
-
-2.	Install Face_recognition
-<pip install face_recognition>
-
 **Command line face recognition:**
 -	To start form command line in my case run command:  _face_recognition knownFace unknownFace_
 The output:
