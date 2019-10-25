@@ -1,4 +1,4 @@
-                            **Welcome to the Python_Face_Recognition wiki!**
+                          # Welcome to the Python_Face_Recognition wiki!
 ***
 
 
