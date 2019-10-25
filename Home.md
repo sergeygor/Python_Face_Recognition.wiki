@@ -9,6 +9,7 @@ Built using dlib’s state-of-the-art face recognition
 built with deep learning. The model has an accuracy of 99.38% on the
 Labeled Faces in the Wild benchmark.
 
+
 **Preconditions:**
 1.	Install CMake. This is an open-source, cross-platform family of tools designed to build, test and package software.
 < pip install cmake >
@@ -16,12 +17,14 @@ Labeled Faces in the Wild benchmark.
 2.	Install Face_recognition
 <pip install face_recognition>
 
+
 **Python files:**
 In my example I exercised several .py files:
 -	findFaces.py: Recognize the faces and location faces on the image
 -	identifyFaces.py: Identify faces and draw boxes around with recognized or unrecognized faces from image with group of faces 
 -	matchFaces.py: Compare the images and find if the desired person on the image
 -	pullFaces.py: Pull faces from the image with group of faces on the image
+
 
 **Command line face recognition:**
 -	To start form command line in my case run command:  _face_recognition knownFace unknownFace_
@@ -104,9 +107,11 @@ unknown_person
 unknown_person
 unknown_person
 
+
 **Notes:**
 When I created the Python file findFaces.py to recognize faces on image.
 I called _.load_image_file(path)_ This library is just calling _scipy.misc.imread(path)_ with a mode parameter. _scipy.misc.imread(path)_ read an image from a file as an array. This function is only available if Python Imaging Library (PIL) is installed. I believe we can use _cv2.imread()_ Instead. 
+
 
 **Resource:**
 Face_recognition: https://pypi.org/project/face_recognition/
