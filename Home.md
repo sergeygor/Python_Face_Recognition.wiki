@@ -118,10 +118,10 @@ I called _.load_image_file(path)_ This library is just calling _scipy.misc.imrea
 
 
 **Resource:**
-Face_recognition: https://pypi.org/project/face_recognition/
-Face_recognition package: https://face-recognition.readthedocs.io/en/latest/face_recognition.html
-CMake: https://pypi.org/project/cmake/
-dlib: http://dlib.net/
+- Face_recognition: https://pypi.org/project/face_recognition/
+- Face_recognition package: https://face-recognition.readthedocs.io/en/latest/face_recognition.html
+- CMake: https://pypi.org/project/cmake/
+- dlib: http://dlib.net/
 
 
 
