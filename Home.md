@@ -12,7 +12,7 @@ Labeled Faces in the Wild benchmark.
 
 **Preconditions:**
 1.	Install CMake. This is an open-source, cross-platform family of tools designed to build, test and package software.
-< pip install cmake >
+<code> pip install cmake </code>
 
 2.	Install Face_recognition
 <pip install face_recognition>
